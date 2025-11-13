@@ -1,4 +1,3 @@
----
 # Digital Store – Digital Products & Tech Courses Platform
 
 **Digital Store** is a modern web application designed to sell **digital products** and provide **technological courses**. 
